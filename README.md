@@ -76,8 +76,7 @@ pip install -r requirements.txt
 
 | Comando | O que faz |
 |---|---|
-| `python aco_gui.py` | ✨ Interface **Mapa Brilhante** (Tkinter) |
-| `python aco_capitais.py` | Animação interativa |
+| `python aco_capitais.py` | ✨ Abre a interface **Mapa Brilhante** (Tkinter) |
 | `python aco_capitais.py --sem-animacao` | Só o resultado no terminal |
 | `python aco_capitais.py --inicio SP --iter 300` | Começa em São Paulo, com 300 iterações |
 | `python aco_capitais.py --alpha 1 --beta 5 --rho 0.2` | Troca os parâmetros |
